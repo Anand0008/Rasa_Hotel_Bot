@@ -1,0 +1,4 @@
+rasa>=2.0.0
+spacy
+sklearn
+mysql-connector-python
