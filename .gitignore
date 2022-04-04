@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Rasa
+models/
+.rasa/
+results/
+story_graph.dot
+
+# Environment & Secrets
+.env
+credentials.yml
+*.db
+*.log
+
+# IDE
+.vscode/
+.idea/
